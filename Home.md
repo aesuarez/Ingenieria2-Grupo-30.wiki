@@ -4,3 +4,5 @@
 [Entrevista 2 ](https://www.dropbox.com/s/fdyzj463blba869/ISII_Grupo30_Entrevista2.odt?dl=0)
 
 [Documento SRS (standard 830)](https://www.dropbox.com/s/uk6qysa68ppn1s4/ISII_Std_%28830%29_SRS.odt?dl=0)
+
+# Diagrama Entidad - Relación[Diagrama Entidad - Relación](https://www.dropbox.com/s/vpg1k42v0zhdvre/DiagramaER.jpg?dl=0)
