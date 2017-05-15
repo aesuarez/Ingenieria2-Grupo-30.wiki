@@ -6,3 +6,5 @@
 [Documento SRS (standard 830)](https://www.dropbox.com/s/uk6qysa68ppn1s4/ISII_Std_%28830%29_SRS.odt?dl=0)
 
 [Diagrama Entidad - Relación](https://www.dropbox.com/s/vpg1k42v0zhdvre/DiagramaER.jpg?dl=0)
+
+[Plan de Gestión del Proyecto](https://www.dropbox.com/s/0awxk3ywh4vyib8/IS2_PGP_SILS.odt?dl=0)
